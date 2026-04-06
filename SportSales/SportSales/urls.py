@@ -16,8 +16,11 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from SportSalesApp import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-
+    path('item/', views.item),
+    path('order/', views.order),
+    path('purchase/', views.purchase)
 ]
