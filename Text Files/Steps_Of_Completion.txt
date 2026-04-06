@@ -1,0 +1,33 @@
+Steps Of Completion:
+
+1. django-admin startproject SportSales
+
+2. cd SportSales -> python manage.py startapp SportSalesApp
+
+3. Made a file called Models.py and entered the details from ERD
+
+4. Migrated the model into the database
+	-> python manage.py makemigrations
+	-> python manage.py migrate
+
+5. Made a super user called admin with email as admin@admin.com, and a password as password 
+	-> python manage.py create superuser
+	-> username: 'admin'
+	-> email: 'admin@admin.com'
+	-> password: 'password'
+
+6. Logged into the Django database
+
+7. Changed settings in AUTH_PASSWORD_VALIDATORS to make new users, admin, user1, staff, and manager
+
+8. Put settings back to normal
+
+9. Added Order, OrderItem, and Item to admin.py to view it in the database on Django
+
+10. Added SportSalesApp into the INSTALLED_APPS section in settings.py
+
+11. Migrated the model into the database
+	-> python manage.py makemigrations
+	-> python manage.py migrate
+
+12. Added __str__(self) in order to view in the database what was added
